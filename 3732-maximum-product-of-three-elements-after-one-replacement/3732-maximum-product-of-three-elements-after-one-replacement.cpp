@@ -1,16 +1,20 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        long long a = 0, b = 0;  
-        for (int x : nums) {
-            x = abs(x);
-            if (x > a) {
-                b = a;
-                a = x;
-            } else if (x > b) {
-                b = x;
+        int maxi1=0, maxi2=0;
+
+        for (auto x:nums) {
+            x =abs(x);
+
+            if (x>=maxi1) {
+                maxi2 = maxi1;
+                maxi1 = x;
+            }
+            else if (x>maxi2) {
+                maxi2 = x;
             }
         }
-        return a * b * 100'000;
+
+        return 100000LL*maxi1*maxi2;
     }
 };
