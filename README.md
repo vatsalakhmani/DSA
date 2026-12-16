@@ -140,6 +140,7 @@
 | [3731-find-missing-elements](https://github.com/vatsalakhmani/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/vatsalakhmani/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vatsalakhmani/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vatsalakhmani/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/vatsalakhmani/DSA/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Simulation
 |  |
@@ -214,6 +215,7 @@
 | [1137-n-th-tribonacci-number](https://github.com/vatsalakhmani/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/vatsalakhmani/DSA/tree/master/1143-longest-common-subsequence) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/vatsalakhmani/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vatsalakhmani/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
