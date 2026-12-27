@@ -4,6 +4,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vatsalakhmani/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/vatsalakhmani/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/vatsalakhmani/DSA/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/vatsalakhmani/DSA/tree/master/0075-sort-colors) |
@@ -18,6 +19,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vatsalakhmani/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/vatsalakhmani/DSA/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/vatsalakhmani/DSA/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/vatsalakhmani/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -214,6 +216,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/vatsalakhmani/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/vatsalakhmani/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/vatsalakhmani/DSA/tree/master/0055-jump-game) |
 | [0322-coin-change](https://github.com/vatsalakhmani/DSA/tree/master/0322-coin-change) |
@@ -390,4 +393,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/vatsalakhmani/DSA/tree/master/1201-ugly-number-iii) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/vatsalakhmani/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
