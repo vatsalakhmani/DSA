@@ -148,6 +148,7 @@
 | [3842-toggle-light-bulbs](https://github.com/vatsalakhmani/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vatsalakhmani/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/vatsalakhmani/DSA/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vatsalakhmani/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Simulation
 |  |
 | ------- |
@@ -182,6 +183,7 @@
 | [0238-product-of-array-except-self](https://github.com/vatsalakhmani/DSA/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/vatsalakhmani/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/vatsalakhmani/DSA/tree/master/1674-minimum-moves-to-make-array-complementary) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/vatsalakhmani/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
