@@ -399,4 +399,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vatsalakhmani/DSA/tree/master/0005-longest-palindromic-substring) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/vatsalakhmani/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
